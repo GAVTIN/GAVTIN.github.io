@@ -77,7 +77,9 @@ a{color:inherit}
 /* Layer colours */
 .fe{--c:var(--fe);--c-tint:var(--fe-tint)}
 .be{--c:var(--be);--c-tint:var(--be-tint)}
+.fs{--c:var(--be);--c-tint:var(--be-tint)}
 .ai{--c:var(--ai);--c-tint:var(--ai-tint)}
+.sd{--c:var(--ink-2);--c-tint:var(--surface-2)}
 .tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-mono);font-size:var(--t-xs);font-weight:500;color:var(--c);background:var(--c-tint);padding:3px 9px;border-radius:999px;white-space:nowrap}
 .tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c)}
 
@@ -280,7 +282,7 @@ footer{padding-block:32px 48px;color:var(--ink-2);font-size:var(--t-xs);display:
         <div class="stat"><span class="stat-n">12+</span><span class="stat-l">years building enterprise web applications</span></div>
         <div class="stat"><span class="stat-n">20%</span><span class="stat-l">shorter load times on a major BFSI product</span></div>
         <div class="stat"><span class="stat-n">60%</span><span class="stat-l">less manual operations effort from one internal tool</span></div>
-        <div class="stat"><span class="stat-n">9</span><span class="stat-l">public projects, from React dashboards to AI agents</span></div>
+        <div class="stat"><span class="stat-n">15</span><span class="stat-l">public project repositories across frontend, backend, system design, full-stack and AI</span></div>
       </div>
     </div>
   </section>
@@ -385,171 +387,51 @@ footer{padding-block:32px 48px;color:var(--ink-2);font-size:var(--t-xs);display:
       <div class="section-head">
         <p class="kicker">Projects</p>
         <h2>What I have built in public</h2>
-        <p>Several of these started as course or capstone work. I list them because the code is open, so you can read how I structure an API, a Redux store or a tool-use loop.</p>
+        <p>Open-source projects grouped by the skills they demonstrate, from React and test-driven development through APIs, system design, full-stack products and AI engineering.</p>
       </div>
 
       <div class="filters" role="group" aria-label="Filter projects by layer">
         <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
         <button class="filter" type="button" data-filter="fe" aria-pressed="false">Frontend</button>
-        <button class="filter" type="button" data-filter="be" aria-pressed="false">Full-stack</button>
+        <button class="filter" type="button" data-filter="be" aria-pressed="false">Backend</button>
+        <button class="filter" type="button" data-filter="sd" aria-pressed="false">System design</button>
+        <button class="filter" type="button" data-filter="fs" aria-pressed="false">Full-stack</button>
         <button class="filter" type="button" data-filter="ai" aria-pressed="false">AI</button>
-        <span class="count" id="count" aria-live="polite">Showing 9 of 9</span>
+        <span class="count" id="count" aria-live="polite">Showing 15 of 15</span>
       </div>
 
       <div class="projects">
-        <article class="card card-wide" id="prism" data-layers="ai be">
-          <div class="card-head"><h3>Prism LLM</h3><div class="card-tags"><span class="tag new">Latest build</span><span class="tag ai">AI</span><span class="tag be">Full-stack</span></div></div>
-          <p class="card-desc">A capstone project from Airtribe's Node.js track: an LLM gateway with a semantic cache. My most recent public build.</p>
-          <div class="proof">
-            <p class="proof-label">Scope</p>
-            <ul>
-              <li>One gateway in front of LLM providers, so applications call a single API</li>
-              <li>A semantic cache that answers similar prompts from stored results, which cuts repeat model calls and cost</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">Node.js</span><span class="chip">LLM gateway</span><span class="chip">Semantic cache</span></div>
-            <div class="links"><a href="https://github.com/GAVTIN/prism-llm" target="_blank" rel="noopener">Source</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="fe"><div class="card-head"><h3>Smart Host Allocator</h3><div class="card-tags"><span class="tag fe">Frontend</span></div></div><p class="card-desc">A React and TypeScript occupancy optimizer that assigns premium and economy guests to hotel rooms while maximizing live revenue and supporting economy-to-premium upgrades.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Pure greedy allocation logic with sorting and upgrade rules</li><li>Responsive modular components and live revenue breakdown</li><li>Vitest and React Testing Library coverage for edge cases and UI flows</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">React 18</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Vitest</span><span class="chip">RTL</span></div><div class="links"><a href="https://github.com/GAVTIN/smart-host-allocator" target="_blank" rel="noopener">Source</a></div></div></article>
 
-        <article class="card" data-layers="fe be">
-          <div class="card-head"><h3>MarketPulse</h3><div class="card-tags"><span class="tag fe">Frontend</span><span class="tag be">Full-stack</span></div></div>
-          <p class="card-desc">A trading simulation platform with authenticated users, realtime price updates, watchlists, order placement, holdings, profit and loss, and admin views. Still being built in the open.</p>
-          <div class="proof">
-            <p class="proof-label">What it shows</p>
-            <ul>
-              <li>TypeScript monorepo with a shared types package between the API and the React app</li>
-              <li>Separate trader and admin roles, documented in an authorization guide</li>
-              <li>Deployed on Render from a config file in the repo</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Node.js</span><span class="chip">Render</span></div>
-            <div class="links"><a href="https://marketpulse-trading-platform.onrender.com" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/GAVTIN/MarketPulse" target="_blank" rel="noopener">Source</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="fe"><div class="card-head"><h3>TDD Todo App</h3><div class="card-tags"><span class="tag fe">Frontend</span></div></div><p class="card-desc">A React, TypeScript and Vite todo application scaffold built around test-first development, typed components and strict modern linting.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>TypeScript-first React component development</li><li>Fast Vite workflow with hot module replacement</li><li>ESLint type-aware and strict configuration</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">TDD</span><span class="chip">ESLint</span></div><div class="links"><a href="https://github.com/GAVTIN/TodoWithTDDTypescriptReact" target="_blank" rel="noopener">Source</a></div></div></article>
 
-        <article class="card" data-layers="fe be">
-          <div class="card-head"><h3>finSight</h3><div class="card-tags"><span class="tag fe">Frontend</span><span class="tag be">Full-stack</span></div></div>
-          <p class="card-desc">A financial health dashboard. Users build a portfolio and get a 0 to 100 health score from diversification, risk and performance, plus threshold alerts. Built as the capstone for the Airtribe AI-First Backend course.</p>
-          <div class="proof">
-            <p class="proof-label">What it shows</p>
-            <ul>
-              <li>Axios interceptor that refreshes an expired token and retries the failed request</li>
-              <li>Three price sources fetched with Promise.allSettled, so partial data still renders</li>
-              <li>Alerts checked every 15 minutes by a cron job, with a hand-written rate limiter</li>
-              <li>Routes, controllers, services and models kept apart; RTK Query invalidates the cache after each mutation</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">React 18</span><span class="chip">Redux Toolkit</span><span class="chip">RTK Query</span><span class="chip">Tailwind</span><span class="chip">Express</span><span class="chip">MongoDB</span></div>
-            <div class="links"><a href="https://github.com/GAVTIN/finSight" target="_blank" rel="noopener">Source</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="be"><div class="card-head"><h3>Wallet Ledger</h3><div class="card-tags"><span class="tag be">Backend</span></div></div><p class="card-desc">A real money-moving wallet backend with double-entry accounting, race-free transfers, idempotent retries, reconciliation and fraud controls.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>PostgreSQL row locks, raw SQL and idempotent money statements</li><li>Nightly reconciliation, risk rules and safe transfer reversals</li><li>Natural-language statement Q&A backed by parameterized SQL</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Node.js 22</span><span class="chip">TypeScript</span><span class="chip">Fastify</span><span class="chip">PostgreSQL</span><span class="chip">pg</span></div><div class="links"><a href="https://github.com/GAVTIN/walletLedger" target="_blank" rel="noopener">Source</a></div></div></article>
 
-        <article class="card" data-layers="fe be">
-          <div class="card-head"><h3>FinWatch</h3><div class="card-tags"><span class="tag fe">Frontend</span><span class="tag be">Full-stack</span></div></div>
-          <p class="card-desc">A real-time portfolio tracker. The dashboard is React 18 with TypeScript, Redux Toolkit and Socket.io, backed by a Node.js API that uses Redis.</p>
-          <div class="proof">
-            <p class="proof-label">What it shows</p>
-            <ul>
-              <li>Socket.io for live updates, Redux Toolkit for state, all written in TypeScript</li>
-              <li>Dashboard charts built with Recharts</li>
-              <li>API covered by Jest and Supertest tests</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">React 18</span><span class="chip">TypeScript</span><span class="chip">Socket.io</span><span class="chip">Redis</span><span class="chip">Recharts</span></div>
-            <div class="links"><a href="https://github.com/GAVTIN/FinWatch-Dashboard" target="_blank" rel="noopener">Dashboard source</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="be"><div class="card-head"><h3>FinWatch API</h3><div class="card-tags"><span class="tag be">Backend</span></div></div><p class="card-desc">A production-style portfolio and alert API with JWT authentication, Redis caching, live prices, WebSocket notifications and CSV exports.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Refresh-token rotation, bcrypt, Helmet and Zod validation</li><li>Redis caching, rate limiting and structured Winston logs</li><li>MongoDB models plus 19 unit and integration tests</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">Redis</span><span class="chip">JWT</span><span class="chip">Jest</span></div><div class="links"><a href="https://github.com/GAVTIN/-FinWatch-API" target="_blank" rel="noopener">Source</a></div></div></article>
 
-        <article class="card" data-layers="fe be">
-          <div class="card-head"><h3>FinEdge</h3><div class="card-tags"><span class="tag fe">Frontend</span><span class="tag be">Full-stack</span></div></div>
-          <p class="card-desc">A personal finance tracker for income, expenses and budgets. The API returns totals, category breakdowns, monthly trends and rule-based savings tips.</p>
-          <div class="proof">
-            <p class="proof-label">What it shows</p>
-            <ul>
-              <li>28 Jest and Supertest tests across 5 files</li>
-              <li>In-memory TTL cache on the summary endpoint, IP rate limiting and a custom error class</li>
-              <li>Frontend with RTK Query cache invalidation, React Hook Form and memoised filtering</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">React 18</span><span class="chip">RTK Query</span><span class="chip">Express</span><span class="chip">JWT</span><span class="chip">Jest</span></div>
-            <div class="links"><a href="https://github.com/GAVTIN/FinEdge" target="_blank" rel="noopener">API source</a><a href="https://github.com/GAVTIN/finEdgeFullstack" target="_blank" rel="noopener">Full-stack source</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="be sd"><div class="card-head"><h3>BookMyShow Database Design</h3><div class="card-tags"><span class="tag be">Backend</span><span class="tag sd">System design</span></div></div><p class="card-desc">A normalized relational schema for a movie ticketing platform, covering cities, theatres, screens, shows, seat categories, bookings and payments.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>15-table MySQL or MariaDB design normalized to BCNF</li><li>Entity relationships, foreign keys and dynamic show pricing</li><li>Production-style DDL, sample data and real show-listing SQL</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip">SQL</span><span class="chip">ERD</span><span class="chip">Normalization</span></div><div class="links"><a href="https://github.com/GAVTIN/dbBookMyShowDesign" target="_blank" rel="noopener">Source</a></div></div></article>
 
-        <article class="card" data-layers="fe">
-          <div class="card-head"><h3>tradeSpex</h3><div class="card-tags"><span class="tag fe">Frontend</span></div></div>
-          <p class="card-desc">A portfolio management app with separate admin and client dashboards.</p>
-          <div class="proof">
-            <p class="proof-label">What it shows</p>
-            <ul>
-              <li>Redux Toolkit async thunks with in-memory caching</li>
-              <li>Consistent error handling across the data layer</li>
-              <li>Role-based views for admins and clients</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">React</span><span class="chip">Redux Toolkit</span><span class="chip">createAsyncThunk</span></div>
-            <div class="links"><a href="https://github.com/GAVTIN/tradeSpex" target="_blank" rel="noopener">Source</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="be"><div class="card-head"><h3>Virtual Event Management API</h3><div class="card-tags"><span class="tag be">Backend</span></div></div><p class="card-desc">A RESTful API for virtual events with registration, authentication, event lifecycle management, participant tracking and role-based access.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>JWT login, bcrypt passwords and organizer or attendee authorization</li><li>In-memory models with modular routes, controllers and services</li><li>47 Jest tests covering authentication and event endpoints</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">JWT</span><span class="chip">bcrypt</span><span class="chip">Nodemailer</span><span class="chip">Jest</span></div><div class="links"><a href="https://github.com/GAVTIN/Virtual-Eevent-Management-Pltatform" target="_blank" rel="noopener">Source</a></div></div></article>
 
-        <article class="card" data-layers="be">
-          <div class="card-head"><h3>Virtual Event Management</h3><div class="card-tags"><span class="tag be">Full-stack</span></div></div>
-          <p class="card-desc">A REST API for virtual events: registration, secure login, event scheduling and participant tracking, with organizer and attendee roles.</p>
-          <div class="proof">
-            <p class="proof-label">What it shows</p>
-            <ul>
-              <li>47 tests (15 auth, 32 events) with the data store reset before every test</li>
-              <li>Passwords hashed with bcrypt, JWT sessions and role-based access; organizers edit only their own events</li>
-              <li>Confirmation emails sent in the background, so a mail failure never fails the request</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">JWT</span><span class="chip">Nodemailer</span><span class="chip">Jest</span></div>
-            <div class="links"><a href="https://github.com/GAVTIN/Virtual-Eevent-Management-Pltatform" target="_blank" rel="noopener">Source</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="sd"><div class="card-head"><h3>Smart Parking Lot System</h3><div class="card-tags"><span class="tag sd">System design</span></div></div><p class="card-desc">A low-level design for a multi-floor parking system covering compatible spot allocation, check-in and check-out transactions, fee calculation and concurrency.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Smallest-compatible-spot allocation and strategy-based fees</li><li>Atomic spot reservation and ticket creation</li><li>Mermaid class and sequence diagrams plus database schemas</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">JavaScript</span><span class="chip">LLD</span><span class="chip">SQL</span><span class="chip">Concurrency</span><span class="chip">Mermaid</span></div><div class="links"><a href="https://github.com/GAVTIN/Smart-Parking-Lot-System" target="_blank" rel="noopener">Source</a></div></div></article>
 
-        <article class="card" data-layers="ai">
-          <div class="card-head"><h3>LLM File System Assistant</h3><div class="card-tags"><span class="tag ai">AI</span></div></div>
-          <p class="card-desc">Ask in plain English, such as "find resumes mentioning Python experience", and Claude searches a folder of PDF, DOCX and text resumes by calling the file tools I wrote.</p>
-          <div class="proof">
-            <p class="proof-label">What it shows</p>
-            <ul>
-              <li>Plain Python tools for read, list, write and search, kept separate from the LLM layer</li>
-              <li>A tool-use loop that prints every call and its arguments, so the agent is inspectable</li>
-              <li>Tests that run against real sample files and against a mocked Claude client</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">Python</span><span class="chip">Claude API</span><span class="chip">Tool use</span><span class="chip">pytest</span></div>
-            <div class="links"><a href="https://github.com/GAVTIN/LLM-Powered-FS-Assistant" target="_blank" rel="noopener">Source</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="fs"><div class="card-head"><h3>FinEdge</h3><div class="card-tags"><span class="tag fs">Full-stack</span></div></div><p class="card-desc">A personal finance tracker with income and expense management, transaction visualization and rule-based savings recommendations.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>React 18, Redux Toolkit and RTK Query frontend</li><li>Express API with JWT auth, validation and JSON persistence</li><li>28 Jest and Supertest backend tests</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">React 18</span><span class="chip">Redux Toolkit</span><span class="chip">Express</span><span class="chip">JWT</span><span class="chip">Tailwind</span></div><div class="links"><a href="https://github.com/GAVTIN/finEdgeFullstack" target="_blank" rel="noopener">Source</a></div></div></article>
 
-        <article class="card" data-layers="ai">
-          <div class="card-head"><h3>Resume screening agent</h3><div class="card-tags"><span class="tag ai">AI</span></div></div>
-          <p class="card-desc">A LangGraph agent that screens resumes, paired with semantic search over the same documents using ChromaDB.</p>
-          <div class="proof">
-            <p class="proof-label">What it shows</p>
-            <ul>
-              <li>Agent workflows modelled as a graph</li>
-              <li>Embeddings and vector search for matching beyond keywords</li>
-            </ul>
-          </div>
-          <div class="card-foot">
-            <div class="chips"><span class="chip">Python</span><span class="chip">LangGraph</span><span class="chip">ChromaDB</span></div>
-            <div class="links"><a href="https://github.com/GAVTIN?tab=repositories" target="_blank" rel="noopener">Browse repositories</a></div>
-          </div>
-        </article>
+        <article class="card" data-layers="fs"><div class="card-head"><h3>FinSight</h3><div class="card-tags"><span class="tag fs">Full-stack</span></div></div><p class="card-desc">A full-stack financial health dashboard for portfolio scoring, live price feeds and scheduled threshold alerts across email, SMS and webhooks.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Health score from diversification, risk and performance</li><li>JWT refresh rotation and MongoDB portfolio models</li><li>Multi-source fetching, cron alerts and RTK Query cache invalidation</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">React 18</span><span class="chip">Redux Toolkit</span><span class="chip">RTK Query</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">node-cron</span></div><div class="links"><a href="https://github.com/GAVTIN/finSight" target="_blank" rel="noopener">Source</a></div></div></article>
+
+        <article class="card" data-layers="fs"><div class="card-head"><h3>Chatify</h3><div class="card-tags"><span class="tag fs">Full-stack</span></div></div><p class="card-desc">A real-time chat application repository for team and individual messaging, with a full-stack product structure designed around live communication.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Real-time messaging architecture</li><li>Backend and frontend integration</li><li>User and conversation-oriented data flows</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Full-stack</span><span class="chip">Real-time</span><span class="chip">JavaScript</span></div><div class="links"><a href="https://github.com/GAVTIN/chatify" target="_blank" rel="noopener">Source</a></div></div></article>
+
+        <article class="card" data-layers="fs ai"><div class="card-head"><h3>Collaborative Task Tracker</h3><div class="card-tags"><span class="tag fs">Full-stack</span><span class="tag ai">AI</span></div></div><p class="card-desc">A collaborative task-management API with teams, assignments, comments, attachments, SSE notifications and optional AI-generated descriptions and summaries.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>SQLite persistence with JWT, bcrypt and 93 automated tests</li><li>Team roles, invitations, pagination and server-sent notifications</li><li>Generative AI features with a zero-external-service fallback</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">SQLite</span><span class="chip">SSE</span><span class="chip">JWT</span><span class="chip">AI assist</span></div><div class="links"><a href="https://github.com/GAVTIN/collaborative-task-tracking-system" target="_blank" rel="noopener">Source</a></div></div></article>
+
+        <article class="card" data-layers="ai"><div class="card-head"><h3>Resume Matcher — MCP Edition</h3><div class="card-tags"><span class="tag ai">AI</span></div></div><p class="card-desc">A LangGraph resume-matching agent that communicates with standalone filesystem and notifications MCP servers through real JSON-RPC 2.0 clients.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Model Context Protocol tools and resources</li><li>LangGraph state machine with bounded concurrency</li><li>Real protocol tests, partial-failure handling and 14 passing tests</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Python</span><span class="chip">LangGraph</span><span class="chip">MCP</span><span class="chip">Claude</span><span class="chip">JSON-RPC</span></div><div class="links"><a href="https://github.com/GAVTIN/Resume-Matcher-MCP-Edition" target="_blank" rel="noopener">Source</a></div></div></article>
+
+        <article class="card" data-layers="ai"><div class="card-head"><h3>LLM File System Assistant</h3><div class="card-tags"><span class="tag ai">AI</span></div></div><p class="card-desc">A Claude-powered assistant that searches PDF, DOCX and text resumes by calling plain Python file tools through a visible tool-use loop.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Read, list, write and search tools separated from the LLM layer</li><li>Every tool call and argument is printed for inspectability</li><li>Tests against real files and a mocked Claude client</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Python</span><span class="chip">Claude API</span><span class="chip">Tool use</span><span class="chip">pytest</span></div><div class="links"><a href="https://github.com/GAVTIN/LLM-Powered-FS-Assistant" target="_blank" rel="noopener">Source</a></div></div></article>
+
+        <article class="card" data-layers="ai"><div class="card-head"><h3>AI Resume Screening System</h3><div class="card-tags"><span class="tag ai">AI</span></div></div><p class="card-desc">A resume RAG system that ingests PDF, DOCX and text resumes, creates persistent embeddings and ranks candidates for a job description.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Sentence Transformers and persistent ChromaDB vectors</li><li>Section-aware resume metadata and skill extraction</li><li>Combined semantic similarity and skill-overlap ranking</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Python</span><span class="chip">ChromaDB</span><span class="chip">Sentence Transformers</span><span class="chip">RAG</span></div><div class="links"><a href="https://github.com/GAVTIN/AIResumeScreeningSystem" target="_blank" rel="noopener">Source</a></div></div></article>
+
+        <article class="card" data-layers="ai fs" id="prism"><div class="card-head"><h3>Prism LLM Gateway</h3><div class="card-tags"><span class="tag ai">AI</span><span class="tag fs">Full-stack</span></div></div><p class="card-desc">An OpenAI-compatible LLM gateway with virtual keys, semantic caching, provider routing, failover, metering and an operations console.</p><div class="proof"><p class="proof-label">What it shows</p><ul><li>Tier routing, failover and per-provider circuit breakers</li><li>Conversation-aware semantic cache and exact nano-USD accounting</li><li>82 automated tests plus live failover and load drills</li></ul></div><div class="card-foot"><div class="chips"><span class="chip">Node.js</span><span class="chip">PGlite</span><span class="chip">LLM gateway</span><span class="chip">Semantic cache</span><span class="chip">Python</span></div><div class="links"><a href="https://github.com/GAVTIN/prism-capstone" target="_blank" rel="noopener">Source</a></div></div></article>
       </div>
-      <p class="note">Project facts come from each repository's README and from my CV.</p>
+      <p class="note">Project facts are based on each repository's README and public source where available.</p>
     </div>
   </section>
 
@@ -632,8 +514,9 @@ footer{padding-block:32px 48px;color:var(--ink-2);font-size:var(--t-xs);display:
         </div>
         <div class="panel">
           <h3>Learning in public</h3>
-          <p>I post about the move from frontend to full-stack and AI as I go.</p>
+          <p>I regularly post technical content on <a href="https://www.linkedin.com/in/gaurav-s-2a7b78421" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">LinkedIn</a>, with more than 2,500 impressions so far.</p>
           <ul>
+            <li>Using AI-assisted development cautiously as a full-stack developer</li>
             <li>LLMs, agents and RAG</li>
             <li>LangChain, LangGraph and MCP servers</li>
             <li>AI evaluation and LLM observability</li>
